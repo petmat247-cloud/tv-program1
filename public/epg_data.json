@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:48:39Z",
+  "generated_at": "2026-12-14T22:11:43Z",
   "sources": {
     "ct": "https://www.ceskatelevize.cz/services-old/programme/xml/schedule.php?user=test&date={date}&channel={channel}&json=1",
     "xmltv": "https://iptv-epg.org/files/epg-cz.xml.gz"
@@ -1420,13 +1420,6 @@
       "source": "https://iptv-epg.org/files/epg-cz.xml.gz",
       "programmes": [
         {
-          "title": "Hacksaw Ridge: Zrození hrdiny",
-          "start": "2026-12-13T00:05:00Z",
-          "stop": "2026-12-13T02:20:00Z",
-          "description": "Desátník Desmond Thomas Doss se stal za druhé světové války patrně jediným odpíračem vojenské služby, který byl později za své hrdinství vyznamenán nejvyšším americkým vojenským vyznamenáním, Medialí cti. Jako člen křesťanské církve Adventisté sedmého dne totiž odmítal zabíjet nepřátelské vojáky, kvůli osobnímu přesvědčení dokonce odmítal do boje nosit zbraň. Po japonském útoku na Pearl Harbor dobrovolně narukoval do americké armády s jediným posláním, zachraňovat lidské životy. Pro svou... vlast ale nakonec dokázal udělat mnohem víc než ostatní. Krátce poté, co Japonci 7. prosince 1941 zaútočili na Pearl Harbor, přihlásil se tehdy třiadvacetiletý Američan Desmond Doss, tak jako mnoho jiných mladíků, do služby vlasti. Z hloubi svého přesvědčení však odmítal nosit jakoukoliv zbraň a zabíjet. Stal se zdravotníkem 307. pěšího pluku 77. pěší divize. Skutečnost, že Doss odmítal zbraň, se nesetkávala s pochopením u jeho spolubojovníků. Jen blázen by chtěl, aby mu v boji kryl záda chlapík, vyzbrojený pouze odhodláním a lékárničkou. Často... musel čelit nevraživosti a útokům ostatních vojáků. Přesto, jako jediný americký voják ve 2. světové v álce, bojoval v první linii neozbrojený. V březnu 1945 vypukla krvavá bitva o Okinawu. Dossova rota měla za úkol dobýt 120 metrů vysoký útes. Když vojáci vyšplhali s pomocí lan na vrchol, dostali se do těžké dělostřelecké, minometné a kulometné palby. Vojín Doss se odmítl ukrýt a zůstal uprostřed krvavého pekla. Snášel jednoho zraněného po druhém z útesu do bezpečí. Během vyčerpávajících 12 hodin, za stálého ostřelování, zachránil životy 75 mužů.",
-          "category": "Biografický"
-        },
-        {
           "title": "Pařba o Vánocích",
           "start": "2026-12-13T02:20:00Z",
           "stop": "2026-12-13T04:00:00Z",
@@ -2688,20 +2681,6 @@
       "source": "https://iptv-epg.org/files/epg-cz.xml.gz",
       "programmes": [
         {
-          "title": "Honba za stíny",
-          "start": "2026-12-12T23:15:00Z",
-          "stop": "2026-12-13T00:05:00Z",
-          "description": "S1 E1 — Najít souvislosti\nDrsná kritika detektiva Stonea ohledně policejního postupu v nedávném případu vede k jeho degradaci a přidělení k pohřešovaným osobám s rozvedenou Ruth Hattersleyovou. Když 16letá Taylor Davisová zmizí, přestože často prchá, Stone je přesvědčen, že je v nebezpečí. Zjistí, že se připojila na web pro sebevražedné teenagery, z nichž dva nedávno zemřeli za podezřelých okolností. Stone navštíví ostrahu Johna Meadowse, který našel tělo jednoho z chlapců, Kierana, ale Stone je přesvědčen, že byl zavražděn. Aaron Scobie, který prodával drogy Taylor, je zatčen, ale popírá, že by věděl o jejím zmizení, a odkazuje Stonea na dívku, kterou Taylor potkala přes stránku s... názvem Leanne.",
-          "category": "Drama"
-        },
-        {
-          "title": "Honba za stíny",
-          "start": "2026-12-13T00:05:00Z",
-          "stop": "2026-12-13T01:05:00Z",
-          "description": "S1 E2 — Najít souvislosti (2)\nStone a inspektor Prior objeví Ruth, kterou 'Leanne' omráčila, což je muž, a Stone usoudí, že láká mladistvé na smrt a dělá z nich sebevrahy. Stone si všímá, že místa, kde byly nalezeny mrtvoly a Ruth napadena, vlastní realitní společnost. Navštíví jejich bytový projekt, kde najde uprchlou Chloe Amosovou. Říká, že čekala v budově, ale byla napadena mužem, kterého vyrušila a který unikl v autě, což Stone částečně identifikuje. Auto vystopuje k bezpečnostní firmě společnosti a Johnu Meadowsovi, o kterém je přesvědčen, že je vrah. Meadows je zatčen, ale 'Leanne' pošle další zprávu, aby si Stone a Ruth uvědomili, že má komplice, který... musí být nalezen, aby zachránili Taylor.",
-          "category": "Drama"
-        },
-        {
           "title": "Vyhnanec",
           "start": "2026-12-13T01:05:00Z",
           "stop": "2026-12-13T02:35:00Z",
@@ -3746,286 +3725,6 @@
       "source": "Česká televize (API)",
       "programmes": [
         {
-          "title": "Zajímavosti z regionů",
-          "start": "2026-12-13T05:00:00Z",
-          "stop": "2026-12-13T05:25:00Z",
-          "description": "Události a informace z kraje, v němž žijete",
-          "category": "Zpravodajství"
-        },
-        {
-          "title": "Počestné paní pardubické",
-          "start": "2026-12-13T05:25:00Z",
-          "stop": "2026-12-13T06:58:00Z",
-          "description": "Komedie o pletichách manželek slovutných měšťanů proti manželce mistra popravčího (1944). Hrají: F. Smolík, J. Štěpničková, J. Marvan, E. Fiala, G. Nezval, J. Plachta, T. Brzková a další. Scénář K. Steklý. Kamera V. Hanuš. Režie M. Frič",
-          "category": "Filmy"
-        },
-        {
-          "title": "Pečení na neděli",
-          "start": "2026-12-13T07:05:00Z",
-          "stop": "2026-12-13T07:41:00Z",
-          "description": "Petra Burianová, známá vítězka první řady soutěže Peče celá země, cestuje po českém a moravském venkově, poslouchá vyprávění pamětnic, a především pátrá po unikátních receptech na pečení. Tentokrát se vypravíme za vánočními recepty do jihočeského Velešína (2025). Režie D. Slabý",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Polopatě",
-          "start": "2026-12-13T07:45:00Z",
-          "stop": "2026-12-13T08:35:00Z",
-          "description": "Moderní hobby magazín Filipa Čapky. Užitečné informace o zahradách, bydlení a stavebních úpravách všeho druhu. Nejnovější trendy pro vaši inspiraci",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Kalendárium",
-          "start": "2026-12-13T08:40:00Z",
-          "stop": "2026-12-13T08:53:00Z",
-          "description": "Zajímavá výročí týdne uvádí Saskia Burešová",
-          "category": "Vzdělávání"
-        },
-        {
-          "title": "Toulavá kamera",
-          "start": "2026-12-13T08:55:00Z",
-          "stop": "2026-12-13T09:24:00Z",
-          "description": "Mozaika z regionů",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Objektiv",
-          "start": "2026-12-13T09:25:00Z",
-          "stop": "2026-12-13T09:53:00Z",
-          "description": "Magazín zahraničních zajímavostí",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Milí Bakaláři",
-          "start": "2026-12-13T10:00:00Z",
-          "stop": "2026-12-13T10:53:00Z",
-          "description": "Vladimír Menšík a Martina Menšíková uvádějí malou retrospektivu bakalářských příběhů J. Dietla a režiséra J. Dudka (2000). V povídkách Klíče, Zástava a Pyžamo hrají: V. Menšík, N. Popelíková, R. Skamene, N. Gaierová, M. Růžek, O. Sklenčka, I. Janžurová, M. Kopecký, J. Bláha, L. Skořepová a další. Připravili: A. Berková, A. Nožička a J. Dudek",
-          "category": "Seriály"
-        },
-        {
-          "title": "StarDance XIV... kolem dokola",
-          "start": "2026-12-13T10:55:00Z",
-          "stop": "2026-12-13T10:59:00Z",
-          "description": "Exkluzivní pohled do zákulisí taneční show",
-          "category": "Zábava"
-        },
-        {
-          "title": "Nedělní debata",
-          "start": "2026-12-13T11:00:00Z",
-          "stop": "2026-12-13T12:00:00Z",
-          "description": "Rok vlády Andreje Babiše. Co koalice dokázala, co zůstalo jen na papíře a jak kabinet hodnotí lidé? Hosté: Petr Macinka /Motoristé/, Martin Červíček /ODS/, Radek Vondráček a Ivan Bartoš /Piráti/",
-          "category": "Publicistika"
-        },
-        {
-          "title": "Jak vyženit z pekla štěstí",
-          "start": "2026-12-13T12:00:00Z",
-          "stop": "2026-12-13T12:50:00Z",
-          "description": "Veselá pohádka o čertovi, který mezi lidmi hledal hříšníka, a přitom našel mnohem víc (1997). Hrají: J. Šmíd, R. Jašków, J. Hálek, T. Vilhelmová, B. Munzarová, L. Munzar, M. Maděrič a další. Scénář M. Kratochvíl. Kamera P. Polák. Režie J. Hovorka",
-          "category": "Děti a mládež"
-        },
-        {
-          "title": "Honza a tři zakleté princezny",
-          "start": "2026-12-13T12:50:00Z",
-          "stop": "2026-12-13T13:31:00Z",
-          "description": "Martin Stropnický coby český chasník Honza ve veselé pohádce o tom, jak najít rozpustilé princezny (1984). Dále hrají: B. Srncová, M. Kvasničková, B. Leichnerová, O. Vízner, K. Augusta, P. Štěpánek, L. Mrkvička, K. Fialová a další. Scénář Z. Brunclíková. Kamera V. Štinglová. Režie S. Simonová",
-          "category": "Děti a mládež"
-        },
-        {
-          "title": "O Honzovi a princezně Dorince",
-          "start": "2026-12-13T13:35:00Z",
-          "stop": "2026-12-13T14:13:00Z",
-          "description": "Martin Stropnický jako Honza musí zachraňovat princeznu před králem Zlatokrálem (1985). Dále hrají: J. Zahajský, K. Seidlová, I. Racek, R. Merunková, J. Kepka, L. Trojan a další. Scénář Z. Brunclíková. Kamera A. Kovács. Režie S. Simonová",
-          "category": "Děti a mládež"
-        },
-        {
-          "title": "Osvětová přednáška v Suché Vrbici",
-          "start": "2026-12-13T14:15:00Z",
-          "stop": "2026-12-13T14:46:00Z",
-          "description": "Malá komedie o svérázném průběhu i výsledku jedné osvětové lékařské přednášky (1992). Hrají: M. Suchánek, O. Vlach, L. Trojan, M. Chytilová, J. Lír, K. Augusta, B. Holišová, J. Hálek, E. Jegorov a další. Scénář podle F. Vinanta napsal Z. Svěrák. Kamera V. Opletal. Režie L. Smoljak, od jehož narození tento týden uplynulo 95 let",
-          "category": "Filmy"
-        },
-        {
-          "title": "Sladce a hladce",
-          "start": "2026-12-13T14:49:00Z",
-          "stop": "2026-12-13T14:51:00Z",
-          "description": null,
-          "category": "Zábava"
-        },
-        {
-          "title": "Konec starých časů",
-          "start": "2026-12-13T14:50:00Z",
-          "stop": "2026-12-13T16:24:00Z",
-          "description": "Prášilovská komedie ve vančurovském duchu s hvězdným hereckým obsazením (1989). Hrají: J. Abrhám, R. Hrušínský, J. Somr, M. Labuda, J. Hanzlík, Ch. Poullain, A. Dvořáková, B. Leichnerová, L. Krbová a další. Scénář J. Menzel a J. Blažek, od jehož narození v těchto dnech uplyne 95 let. Kamera J. Šofr. Režie J. Menzel",
-          "category": "Filmy"
-        },
-        {
-          "title": "Adventní koncerty České televize 2026",
-          "start": "2026-12-13T16:30:00Z",
-          "stop": "2026-12-13T17:25:00Z",
-          "description": "Přímý přenos z kostela Povýšení sv. Kříže v Rožmitále pod Třemšínem je věnován organizaci Centrum LADA. Účinkují: E. Janečková, P. Hradil, I. Toušlová, V. Hudeček, J. Vodička, Š. Margita, DEFbrass, L. Bočková, A. Hedar, Maria Ensamble, Prague Cello Quartet a H. Hoyer. Režie A. Rezek",
-          "category": "Hudba"
-        },
-        {
-          "title": "Herbář",
-          "start": "2026-12-13T17:25:00Z",
-          "stop": "2026-12-13T17:51:00Z",
-          "description": "Příroda, dobré jídlo, zdravá krajina, zahrada i člověk. A taky spousta nového! To je Herbář! Provází K. Winterová. Režie J. Včela",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Události za okamžik a počasí",
-          "start": "2026-12-13T17:55:00Z",
-          "stop": "2026-12-13T18:00:00Z",
-          "description": "Hlavní události a předpověď počasí",
-          "category": null
-        },
-        {
-          "title": "Události",
-          "start": "2026-12-13T18:00:00Z",
-          "stop": "2026-12-13T18:50:00Z",
-          "description": "Hlavní zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne v ČR i ve světě",
-          "category": "Zpravodajství"
-        },
-        {
-          "title": "Branky, body, vteřiny",
-          "start": "2026-12-13T18:52:00Z",
-          "stop": "2026-12-13T19:05:00Z",
-          "description": null,
-          "category": "Sport"
-        },
-        {
-          "title": "Losování Sportky a Šance",
-          "start": "2026-12-13T19:05:00Z",
-          "stop": "2026-12-13T19:08:00Z",
-          "description": null,
-          "category": "Zábava"
-        },
-        {
-          "title": "Sladce a hladce",
-          "start": "2026-12-13T19:08:00Z",
-          "stop": "2026-12-13T19:10:00Z",
-          "description": null,
-          "category": "Zábava"
-        },
-        {
-          "title": "Anežka",
-          "start": "2026-12-13T19:10:00Z",
-          "stop": "2026-12-13T20:15:00Z",
-          "description": "Anežka Česká se dokázala postavit době a zvolit místo světské moci cestu víry, lidskosti a pomoci druhým. Premiéra historické minisérie o přemyslovské princezně. Hrají: E. Křenková, B. Bočková, V. Zavadil, D. Fischer, J. Kolařík, M. Mitaš, J. Jankovský, O. Hes, D. Pavlovičová a další. Scénář T. Brdečková. Kamera M. Štrba. Režie L. Wimmerová",
-          "category": "Filmy"
-        },
-        {
-          "title": "Výborná SHOW",
-          "start": "2026-12-13T20:20:00Z",
-          "stop": "2026-12-13T21:05:00Z",
-          "description": "Talk show Lucie Výborné se zpěvačkou Helenou Vondráčkovou a herečkami Barborou Seidlovou a Eliškou Křenkovou na téma \"Filmové princezny\". Režie J. Sommer",
-          "category": "Zábava"
-        },
-        {
-          "title": "Výsledky losování Šťastných 10",
-          "start": "2026-12-13T21:04:00Z",
-          "stop": "2026-12-13T21:05:00Z",
-          "description": null,
-          "category": "Zábava"
-        },
-        {
-          "title": "Jára Cimrman, ležící, spící",
-          "start": "2026-12-13T21:05:00Z",
-          "stop": "2026-12-13T22:27:00Z",
-          "description": "Několik epizod ze života geniálního všeumělce ve filmu režiséra Ladislava Smoljaka, od jehož narození tento týden uplynulo 95 let. Česká komedie (1983). Hrají: Z. Svěrák, P. Čepek, V. Kaplanová, J. Abrhám, L. Šafránková, L. Frej, J. Zahajský a další. Scénář L. Smoljak a Z. Svěrák",
-          "category": "Filmy"
-        },
-        {
-          "title": "Na kus řeči",
-          "start": "2026-12-13T22:30:00Z",
-          "stop": "2026-12-13T23:13:00Z",
-          "description": "Miroslav Donutil si povídá se sportovními redaktory ČT Petrem Vichnarem, Robertem Zárubou, Vojtěchem Bernatským a Petrem Svěceným (2002). Režie I. Paukert",
-          "category": "Zábava"
-        },
-        {
-          "title": "Toulky Českem budoucnosti VI.",
-          "start": "2026-12-13T23:15:00Z",
-          "stop": "2026-12-13T23:41:00Z",
-          "description": "V podzimním speciálu Toulavé kamery se moderátorská dvojice Iveta Toušlová a Josef Maršál přenese do Česka budoucnosti. Zavede vás za firmami a vědci, kteří předběhli dobu a svými objevy a prací mění svět a hrají v něm prim",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Hobby naší doby",
-          "start": "2026-12-13T23:45:00Z",
-          "stop": "2026-12-14T00:11:00Z",
-          "description": "Jiřina Bohdalová v půlhodince inspirací a zajímavostí pro volný čas",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Po stopách hvězd",
-          "start": "2026-12-14T00:10:00Z",
-          "stop": "2026-12-14T00:36:00Z",
-          "description": "Obrazový životopis slavných – tentokrát Věry Špinarové, od jejíhož narození uplynulo 75 let (2009). Režie K. Průchová",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Kde bydlely princezny",
-          "start": "2026-12-14T00:40:00Z",
-          "stop": "2026-12-14T00:58:00Z",
-          "description": "Na zámek Vranov nad Dyjí za Nesmrtelnou tetou, Z. Zelenkou a F. Blažkem s J. Wehrenbergem a H. Vítovou (2010)",
-          "category": "Vzdělávání"
-        },
-        {
-          "title": "Květná zahrada",
-          "start": "2026-12-14T01:00:00Z",
-          "stop": "2026-12-14T01:18:00Z",
-          "description": "Zuzana Slavíková provází unikátním kroměřížským Libosadem (2009). Režie P. Lokaj",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Pod pokličkou",
-          "start": "2026-12-14T01:20:00Z",
-          "stop": "2026-12-14T01:42:00Z",
-          "description": "To, co má rád páníček, nemusí jíst mazlíček. Co všechno nevíme a víme o tom, co pijeme a jíme (2005)",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Chalupa je hra",
-          "start": "2026-12-14T01:40:00Z",
-          "stop": "2026-12-14T02:02:00Z",
-          "description": "Záchrana kůlny před demolicí (2008). Magazín nejen pro chataře a chalupáře",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Zahrada je hra",
-          "start": "2026-12-14T02:05:00Z",
-          "stop": "2026-12-14T02:27:00Z",
-          "description": "Klidná zóna u rušné cesty (2005). Fůra nápadů pro vaši zahradu",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Bydlení je hra",
-          "start": "2026-12-14T02:30:00Z",
-          "stop": "2026-12-14T02:51:00Z",
-          "description": "Z chlapeckého pokojíku pokoj pro mladého muže. Magazín o kultuře bydlení",
-          "category": "Magazíny"
-        },
-        {
-          "title": "Manéž Bolka Polívky",
-          "start": "2026-12-14T02:50:00Z",
-          "stop": "2026-12-14T03:59:00Z",
-          "description": "Spoluúčinkují: polské smyčcové kvarteto MozArt group s hudebním kabaretem a klaunerií, hudební skupina Mako! Mako, akrobatické duo DaeMen, M. Daniel, Barin a Fretti (2011). Režie R. Chudoba",
-          "category": "Zábava"
-        },
-        {
-          "title": "Banánové rybičky",
-          "start": "2026-12-14T04:00:00Z",
-          "stop": "2026-12-14T04:24:00Z",
-          "description": "Zábavná talk show Haliny Pawlowské, tentokrát na téma \"jak přežít nevěru\" (1999). Spoluúčinkují M. Knížák a E. Steimarová. Režie J. Rásocha a K. Czaban",
-          "category": "Zábava"
-        },
-        {
-          "title": "Zajímavosti z regionů",
-          "start": "2026-12-14T04:30:00Z",
-          "stop": "2026-12-14T04:55:00Z",
-          "description": "Události a informace z kraje, v němž žijete",
-          "category": "Zpravodajství"
-        },
-        {
           "title": "Studio 6",
           "start": "2026-12-14T04:59:00Z",
           "stop": "2026-12-14T08:00:00Z",
@@ -4532,14 +4231,14 @@
         {
           "title": "StarDance XIV... když hvězdy tančí",
           "start": "2026-12-16T12:10:00Z",
-          "stop": "2026-12-16T14:05:00Z",
+          "stop": "2026-12-16T14:07:00Z",
           "description": "Finálový večer čtrnácté řady velkolepé taneční show. Zbývající tři hvězdné páry předvedou své nejlepší tance. Uvidíme je i v kategorii freestyle, v níž mohou předvést jakékoliv taneční číslo podle svého vkusu a fantazie. Nebudou chybět ani skvělí moderátoři, zábavná i kritická porota a báječně naladěný MoonDance Orchestra M. Kumžáka. Podpořte svůj hvězdný pár! Režie V. Bělohradský",
           "category": "Zábava"
         },
         {
           "title": "StarDance XIV... když hvězdy tančí - Rozhodnutí",
-          "start": "2026-12-16T14:10:00Z",
-          "stop": "2026-12-16T14:55:00Z",
+          "start": "2026-12-16T14:05:00Z",
+          "stop": "2026-12-16T14:56:00Z",
           "description": null,
           "category": "Zábava"
         },
@@ -5627,6 +5326,244 @@
           "stop": "2026-12-21T04:55:00Z",
           "description": "Události a informace z kraje, v němž žijete",
           "category": "Zpravodajství"
+        },
+        {
+          "title": "Studio 6",
+          "start": "2026-12-21T04:59:00Z",
+          "stop": "2026-12-21T08:00:00Z",
+          "description": "Zpravodajský náskok do nového dne. Ranní infoservis ČT",
+          "category": "Zpravodajství"
+        },
+        {
+          "title": "Máme se rádi",
+          "start": "2026-12-21T08:00:00Z",
+          "stop": "2026-12-21T08:43:00Z",
+          "description": "M. Procházková v komedii o paní Martínkové, která by ráda strávila Štědrý večer se svými dětmi (1987). Hrají: A. Kreuzmannová, L. Hruška, K. Vochoč, L. Ondráček, K. Krejčí a další. Scénář H. Pawlowská a M. Adamec. Kamera J. Zaoral. Režie A. Müller",
+          "category": "Filmy"
+        },
+        {
+          "title": "Návštěvní hodiny",
+          "start": "2026-12-21T08:50:00Z",
+          "stop": "2026-12-21T09:59:00Z",
+          "description": "Příběh o tom, co znamená domov a jeho kořeny... (1986). Hrají: R. Hrušínský, L. Frej, A. Molčík, Z. Hadrbolcová, M. Stropnický, který minulý týden oslavil 70. narozeniny, B. Poloczek, D. Batulková, J. Skopeček, L. Štědrá a další. Scénář A. Máša. Kamera V. Opletal. Režie P. Háša",
+          "category": "Filmy"
+        },
+        {
+          "title": "Chacha, cheche, chichi...!",
+          "start": "2026-12-21T10:05:00Z",
+          "stop": "2026-12-21T10:29:00Z",
+          "description": "Dělat legraci není žádná sranda, to velmi dobře vědí J. Bohdalová, V. Postránecký, B. Poloczek, J. Satinský, N. Lichý, J. Sedláček, V. Špinarová, J. Štěpnička a další (2007). Připravili M. Dohnal a V. Mráz",
+          "category": "Zábava"
+        },
+        {
+          "title": "AZ-kvíz",
+          "start": "2026-12-21T10:30:00Z",
+          "stop": "2026-12-21T10:55:00Z",
+          "description": "Soutěž pro každého",
+          "category": "Zábava"
+        },
+        {
+          "title": "Zprávy ve 12",
+          "start": "2026-12-21T11:00:00Z",
+          "stop": "2026-12-21T11:20:00Z",
+          "description": "Nejdůležitější události dne v ČR i ve světě",
+          "category": "Zpravodajství"
+        },
+        {
+          "title": "Předpověď počasí, sportovní zprávy",
+          "start": "2026-12-21T11:20:00Z",
+          "stop": "2026-12-21T11:29:00Z",
+          "description": "Souhrn meteorologických informací uplynulých 24 hodin a prognóza vývoje počasí na příští dny",
+          "category": null
+        },
+        {
+          "title": "Srdíčko",
+          "start": "2026-12-21T11:30:00Z",
+          "stop": "2026-12-21T12:57:00Z",
+          "description": "je nejen zlatý starožitný šperk srdcovitého tvaru, který je doličným předmětem pátrání... Jana Hlaváčová jako kriminalistka řeší vraždu na Novém Světě (1987). Dále hrají: J. Preissová, L. Munzar, V. Kubánková, Y. Blanarovičová, Z. Fišárková, P. Meissel, M. Kňažko, J. Kodet a další. Kamera V. Holomek. Scénář a režie E. Sadková",
+          "category": "Filmy"
+        },
+        {
+          "title": "Herbář",
+          "start": "2026-12-21T13:00:00Z",
+          "stop": "2026-12-21T13:26:00Z",
+          "description": "Příroda, dobré jídlo, zdravá krajina, zahrada i člověk. A taky spousta nového! To je Herbář! Provází K. Winterová. Režie J. Včela",
+          "category": "Magazíny"
+        },
+        {
+          "title": "Modrý den",
+          "start": "2026-12-21T13:30:00Z",
+          "stop": "2026-12-21T14:40:00Z",
+          "description": "Jana Paulová v dramatickém příběhu z posledních dnů 2. světové války. Televizní zpracování povídky Arnošta Lustiga, jehož 100. výročí narození si dnes připomínáme (1994). Dále hrají: V. Vydra, S. Skopal a T. Fischerová. Kamera J. Matiášek. Scénář a režie E. Sadková",
+          "category": "Filmy"
+        },
+        {
+          "title": "Vánoční čas s Marií Rottrovou",
+          "start": "2026-12-21T14:40:00Z",
+          "stop": "2026-12-21T15:08:00Z",
+          "description": "Příjemné setkání s naší populární zpěvačkou, v němž vedle písní inspirovaných vánoční náladou zazní i část Vánoční mše, kterou napsal její otec, skladatel a varhaník V. Rotter (1998). Kamera M. Kubala a J. Špelda. Scénář a režie T. Šimerda",
+          "category": "Hudba"
+        },
+        {
+          "title": "Na krok od nebe VIII",
+          "start": "2026-12-21T15:10:00Z",
+          "stop": "2026-12-21T15:55:00Z",
+          "description": "Hory umí střežit tajemství lidských srdcí, úkolem policie je však přijít jim na kloub. Osmá řada italského detektivního seriálu z oblasti Horní Adiže (2025). Hrají: E. Ianniello, G. Buscemiová, M. Rosetti, G. Pozzoli, S. Iansitiová, R. Degan a další. Režie Laszlo Barbo",
+          "category": "Seriály"
+        },
+        {
+          "title": "Toulavá kamera",
+          "start": "2026-12-21T15:55:00Z",
+          "stop": "2026-12-21T16:24:00Z",
+          "description": "Mozaika z regionů",
+          "category": "Magazíny"
+        },
+        {
+          "title": "AZ-kvíz",
+          "start": "2026-12-21T16:30:00Z",
+          "stop": "2026-12-21T16:55:00Z",
+          "description": "Soutěž pro každého",
+          "category": "Zábava"
+        },
+        {
+          "title": "Události v regionech",
+          "start": "2026-12-21T17:00:00Z",
+          "stop": "2026-12-21T17:25:00Z",
+          "description": "Hlavní regionální zpravodajská relace České televize. Souhrn nejdůležitějších událostí v krajích České republiky",
+          "category": "Zpravodajství"
+        },
+        {
+          "title": "Kde domov můj?",
+          "start": "2026-12-21T17:25:00Z",
+          "stop": "2026-12-21T17:50:00Z",
+          "description": "Zábavná vědomostní soutěž. Moderuje Aleš Háma. Režie Z. Fiala",
+          "category": "Zábava"
+        },
+        {
+          "title": "Události za okamžik a počasí",
+          "start": "2026-12-21T17:55:00Z",
+          "stop": "2026-12-21T18:00:00Z",
+          "description": "Hlavní události a předpověď počasí",
+          "category": null
+        },
+        {
+          "title": "Události",
+          "start": "2026-12-21T18:00:00Z",
+          "stop": "2026-12-21T18:54:00Z",
+          "description": "Hlavní zpravodajská relace České televize. Souhrn nejdůležitějších událostí dne v ČR i ve světě",
+          "category": "Zpravodajství"
+        },
+        {
+          "title": "Branky, body, vteřiny",
+          "start": "2026-12-21T18:56:00Z",
+          "stop": "2026-12-21T19:06:00Z",
+          "description": null,
+          "category": "Sport"
+        },
+        {
+          "title": "Dvanáct měsíčků",
+          "start": "2026-12-21T19:10:00Z",
+          "stop": "2026-12-21T20:46:00Z",
+          "description": "Tři nesplnitelné úkoly pro všechny vdavekchtivé dívky. Ale jen jedna bude ta pravá. R. Vojtek, V. Žilková a M. Majkusová ve filmovém zpracování klasické pohádky B. Němcové. Dále hrají: I. Korolová, J. Komínek, V. Postránecký, P. Kříž, O. Jirák, M. Táborský, R. Brzobohatý, V. Čapka a další. Scénář J. Janíková a K. Janák. Kamera M. Preiss. Režie K. Janák",
+          "category": "Děti a mládež"
+        },
+        {
+          "title": "Poslední aristokratka",
+          "start": "2026-12-21T20:45:00Z",
+          "stop": "2026-12-21T22:30:00Z",
+          "description": "Rodinná komedie Jiřího Vejdělka podle stejnojmenného bestselleru Evžena Bočka. Rodilý Newyročan Frank Kostka s rodinou zdědí díky svým šlechtickým předkům vedle rodového sídla i zpátečnického kastelána, bodrou hospodyni či hypochondrického údržbáře (2019). Hrají: H. Čermák, T. Dyková, Y. Stolařová, E. Balzerová, M. Pechlát, P. Liška, V. Kotek, T. Pauhofová a další. Kamera V. Smutný. Scénář a režie J. Vejdělek",
+          "category": "Filmy"
+        },
+        {
+          "title": "Výsledky losování Šťastných 10 a Extra Renty",
+          "start": "2026-12-21T22:34:00Z",
+          "stop": "2026-12-21T22:35:00Z",
+          "description": null,
+          "category": "Zábava"
+        },
+        {
+          "title": "Na kus řeči",
+          "start": "2026-12-21T22:35:00Z",
+          "stop": "2026-12-21T23:17:00Z",
+          "description": "Posezení Miroslava Donutila se stálicemi české hudební scény s Jiřím Suchým a Yvettou Simonovou (2001). Režie A. Vomáčka",
+          "category": "Zábava"
+        },
+        {
+          "title": "AZ-kvíz",
+          "start": "2026-12-21T23:20:00Z",
+          "stop": "2026-12-21T23:45:00Z",
+          "description": "Soutěž pro každého",
+          "category": "Zábava"
+        },
+        {
+          "title": "Góly, fóry, legendy",
+          "start": "2026-12-21T23:45:00Z",
+          "stop": "2026-12-22T00:22:00Z",
+          "description": "Veselé a mnohdy neuvěřitelné okamžiky ze stadionů a komentátorských kabin nabízí Vojtěch Bernatský a jeho hosté – K. Polák, P. Svěcený, A. Panenka a V. Lukáč (2009). Režie J. Procházka",
+          "category": "Zábava"
+        },
+        {
+          "title": "Z metropole",
+          "start": "2026-12-22T00:25:00Z",
+          "stop": "2026-12-22T00:51:00Z",
+          "description": "Souhrn toho nejdůležitějšího, co se událo v Praze v uplynulých sedmi dnech",
+          "category": "Magazíny"
+        },
+        {
+          "title": "Kalendárium",
+          "start": "2026-12-22T00:55:00Z",
+          "stop": "2026-12-22T01:08:00Z",
+          "description": "Zajímavá výročí týdne uvádí Saskia Burešová",
+          "category": "Vzdělávání"
+        },
+        {
+          "title": "Po stopách českých betlémů",
+          "start": "2026-12-22T01:05:00Z",
+          "stop": "2026-12-22T01:57:00Z",
+          "description": "Obrazově poutavý, poetický vánoční dokument vypráví o počátcích tradice stavění betlémů a jejich odlišnostech v jednotlivých regionech (2019). Režie M. Fišer Rozbrojová",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Banánové rybičky",
+          "start": "2026-12-22T02:00:00Z",
+          "stop": "2026-12-22T02:28:00Z",
+          "description": "Zábavná talk show Haliny Pawlowské, tentokrát na téma \"jak využít boj\" (2005). Spoluúčinkují V. Gajerová a K. Michal. Režie: H. Pawlowská, P. Ryšavý a K. Czaban",
+          "category": "Zábava"
+        },
+        {
+          "title": "Pod pokličkou",
+          "start": "2026-12-22T02:30:00Z",
+          "stop": "2026-12-22T02:52:00Z",
+          "description": "Čokoláda – pro zdraví paráda (2009). Co všechno nevíme a víme o tom, co pijeme a jíme",
+          "category": "Magazíny"
+        },
+        {
+          "title": "Zahrada je hra",
+          "start": "2026-12-22T02:55:00Z",
+          "stop": "2026-12-22T03:17:00Z",
+          "description": "Snadná práce jsou adventní dekorace (2008). Fůra nápadů pro vaši zahradu",
+          "category": "Magazíny"
+        },
+        {
+          "title": "Chalupa je hra",
+          "start": "2026-12-22T03:20:00Z",
+          "stop": "2026-12-22T03:42:00Z",
+          "description": "Jak připravit Vánoce hravě a vlastníma rukama (2010). Magazín nejen pro chataře a chalupáře",
+          "category": "Magazíny"
+        },
+        {
+          "title": "Život je pes",
+          "start": "2026-12-22T03:40:00Z",
+          "stop": "2026-12-22T04:24:00Z",
+          "description": "Čtyřnozí hrdinové, kteří dokáží neskutečné věci. Prošli tvrdým výcvikem a teď mohou pomáhat. Díky nim si jejich majitelé realizují vlastní sny a cíle. Dokumentární seriál o asistenčních a vodicích psech, jejich trenérech i majitelích (2013). Režie J. Fedurco",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Události v regionech",
+          "start": "2026-12-22T04:30:00Z",
+          "stop": "2026-12-22T04:55:00Z",
+          "description": "Hlavní regionální zpravodajská relace České televize. Souhrn nejdůležitějších událostí v krajích České republiky",
+          "category": "Zpravodajství"
         }
       ]
     },
@@ -5636,265 +5573,6 @@
       "logo": "https://www.sms.cz/kategorie/televize/bmp/loga/velka/ct2.png",
       "source": "Česká televize (API)",
       "programmes": [
-        {
-          "title": "Mayové a jejich poslední velká města",
-          "start": "2026-12-13T05:00:00Z",
-          "stop": "2026-12-13T05:52:00Z",
-          "description": "Je-li Mezoamerika kolébkou mayské civilizace, pak lze poloostrov Yucatán považovat za místo, kde se odehrávaly její poslední hodiny. Velkolepé památky svědčí o umu zdejších stavitelů. Francouzský dokument",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Deset století architektury",
-          "start": "2026-12-13T05:50:00Z",
-          "stop": "2026-12-13T06:02:00Z",
-          "description": "V harmonické krajině Pošumaví jsou dodnes roztroušeny cenné venkovské kostely z období přelomu románského a gotického slohu (1999). Scénář a režie T. Šimerda",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "William a Harry: vzestup a pád",
-          "start": "2026-12-13T06:05:00Z",
-          "stop": "2026-12-13T06:50:00Z",
-          "description": "Po smrti královny se William stává korunním princem a Harry s cejchem \"náhradníka\" odchází do Ameriky. Příběh plný skandálů, tragédií a zrad. Britský dokumentární cyklus",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Československý filmový týdeník 1976",
-          "start": "2026-12-13T06:55:00Z",
-          "stop": "2026-12-13T07:07:00Z",
-          "description": "jak byl promítán v kinech právě před padesáti lety",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Hledání ztraceného času",
-          "start": "2026-12-13T07:05:00Z",
-          "stop": "2026-12-13T07:25:00Z",
-          "description": "Hlasy osobností z přelomu 19. a 20. století, jež se dochovaly na pásu zvukového filmu (1995). Připravili K. Čáslavský a P. Vantuch",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Historie.cs",
-          "start": "2026-12-13T07:30:00Z",
-          "stop": "2026-12-13T08:21:00Z",
-          "description": "Silvestr roku 406. Jedna z důležitých událostí rozpadání Západořímské říše. Germánské kmeny překročily zamrzlý Rýn a vpadly do Gálie. Jak vypadala dramatická doba stěhování národů? Jak ji vnímali účastníci událostí a jak se na ní dívá soudobá věda? Diskutuje P. Čech se svými hosty",
-          "category": "Publicistika"
-        },
-        {
-          "title": "Olověná voda",
-          "start": "2026-12-13T08:25:00Z",
-          "stop": "2026-12-13T08:43:00Z",
-          "description": "Blok občanské a ekologické publicistiky",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Občanské noviny",
-          "start": "2026-12-13T08:43:00Z",
-          "stop": "2026-12-13T08:51:00Z",
-          "description": "Představujeme občanské iniciativy, které bdí nad ochranou životního prostředí a dobrou správou věcí ve veřejném zájmu - kdo vám pomůže?",
-          "category": "Publicistika"
-        },
-        {
-          "title": "Křesťanský magazín",
-          "start": "2026-12-13T08:50:00Z",
-          "stop": "2026-12-13T09:16:00Z",
-          "description": "Pozvání na pražský Vyšehrad a do Rožmitálu pod Třemšínem. Zajímavosti ze života víry. Uvádí J. Vávra",
-          "category": "Náboženské"
-        },
-        {
-          "title": "Cesty víry",
-          "start": "2026-12-13T09:20:00Z",
-          "stop": "2026-12-13T09:46:00Z",
-          "description": "Fotograf Jindřich Buxbaum využívá sounáležitosti se židovskou komunitou a s fotoaparátem proniká přímo do jejího nitra. Dokument J. Slomianého a P. Všelichové",
-          "category": "Náboženské"
-        },
-        {
-          "title": "Do konce",
-          "start": "2026-12-13T09:45:00Z",
-          "stop": "2026-12-13T10:29:00Z",
-          "description": "Docusoap České televize o užívání života do poslední chvíle. Režie L. Kallistová Jablonská a J. Třešňák",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Euro Hockey Tour mužů 2026/2027",
-          "start": "2026-12-13T10:35:00Z",
-          "stop": "2026-12-13T13:05:00Z",
-          "description": "Přímý přenos utkání SWISS Ice Hockey Games (Curych)",
-          "category": "Sport"
-        },
-        {
-          "title": "Markéta Davidová",
-          "start": "2026-12-13T13:20:00Z",
-          "stop": "2026-12-13T13:27:00Z",
-          "description": "Nejlepší čeští sportovci se vracejí do oddílů, ve kterých začínali, a ke vzpomínkám připojují i finanční dar na podporu mládeže",
-          "category": "Sport"
-        },
-        {
-          "title": "SP v biatlonu 2026/2027",
-          "start": "2026-12-13T13:30:00Z",
-          "stop": "2026-12-13T14:22:00Z",
-          "description": "Přímý přenos závodu mužů s hromadným startem (Annecy – Le Grand-Bornand)",
-          "category": "Sport"
-        },
-        {
-          "title": "Manu a Matěj na cestě po Toskánsku",
-          "start": "2026-12-13T14:25:00Z",
-          "stop": "2026-12-13T14:51:00Z",
-          "description": "Tradiční moderátorská dvojice Emanuele Ridi a Matěj Ruppert na cestách za osobnostmi italské gastronomie, zajímavými lokálními produkty a recepty prosycenými italským sluncem. Tentokrát se vypraví do historického regionu v údolí řeky Magra zvaného Lunigiana. Režie M. Herz",
-          "category": "Zábava"
-        },
-        {
-          "title": "Příběhy staveb",
-          "start": "2026-12-13T14:55:00Z",
-          "stop": "2026-12-13T15:03:00Z",
-          "description": "Nejzajímavější stavební projekty realizované na našem území od vzniku samostatné České republiky. Připravili P. Miškejová a S. Schneeweis",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Největší apokalypsy dějin II",
-          "start": "2026-12-13T15:05:00Z",
-          "stop": "2026-12-13T15:55:00Z",
-          "description": "Džungle jihovýchodní Asie ukrývají mnoho mýtů a legend o civilizacích pohlcených deštnými pralesy. Naši představivost zvláště probouzí jeden z těchto příběhů. Epizoda z britsko-německého dokumentárního cyklu",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Patrick a vorvaň",
-          "start": "2026-12-13T15:55:00Z",
-          "stop": "2026-12-13T16:46:00Z",
-          "description": "Příběh muže, který jako dítě viděl v přírodovědeckém muzeu kostru kytovce a od té doby toužil spatřit jedny z největších tvorů na vlastní oči. Kariéru právníka pověsil na hřebík a stal se potápěčem, fotografem a filmařem přírody. A znalcem vorvaňů! Rakouský dokument",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Tajemné Machu Picchu a Posvátné údolí Inků",
-          "start": "2026-12-13T16:50:00Z",
-          "stop": "2026-12-13T17:42:00Z",
-          "description": "Nádherné a zcela jedinečné prostředí jedné z nejvyspělejších civilizací lidských dějin ukryté v peruánských Andách. Francouzský dokument",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Indonéští bojovníci, umění biče",
-          "start": "2026-12-13T17:45:00Z",
-          "stop": "2026-12-13T18:28:00Z",
-          "description": "Hluboký spirituální rozměr rituálu na ostrově Flores, kde prolitá krev bojovníků slouží jako oběť předkům. Německý dokument",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Zašlapané projekty",
-          "start": "2026-12-13T18:30:00Z",
-          "stop": "2026-12-13T18:48:00Z",
-          "description": "Kdyby se nenarodil v Československu, zřejmě by pozměnil dobývání světa pod mořskou hladinou. Dokument z cyklu o unikátních nápadech, projektech a objevech, které za minulého režimu nesměly spatřit světlo světa (2009). Připravili L. Carbolová a J. Novák",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Zprávy v českém znakovém jazyce",
-          "start": "2026-12-13T18:50:00Z",
-          "stop": "2026-12-13T19:00:00Z",
-          "description": null,
-          "category": "Zpravodajství"
-        },
-        {
-          "title": "Podivné dědictví",
-          "start": "2026-12-13T19:00:00Z",
-          "stop": "2026-12-13T21:00:00Z",
-          "description": "Na Divokém západě s univerzitním vzděláním neprorazíte. Terence Hill v italské westernové komedii (1972). Dále hrají: Y. Somerová, H. Carey, G. Walcott, D. Barto a další. Scénář a režie E. B. Clucher",
-          "category": "Filmy"
-        },
-        {
-          "title": "Četník ze Saint Tropez",
-          "start": "2026-12-13T21:05:00Z",
-          "stop": "2026-12-13T22:40:00Z",
-          "description": "Takového strážce zákona by potřebovalo každé město! Louis de Funès vždy ve střehu! Francouzsko-italská komedie (1964). Dále hrají: G. Gradová, M. Galabru, Ch. Marin, J. Lefebvre a další. Režie Jean Girault",
-          "category": "Filmy"
-        },
-        {
-          "title": "Zemědělství v USA, ráji nezdravých potravin",
-          "start": "2026-12-13T22:45:00Z",
-          "stop": "2026-12-13T23:38:00Z",
-          "description": "Americký model agrobyznysu jak ho v Evropě neznáme – pro mnohé neekologické a neudržitelné, pro jiné jediná cesta, jak nasytit svět. Film zkoumá formy a dopady intenzivního zemědělství, jež je řízeno dvěma magickými slovy: produktivita a zisk. Francouzský dokument",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Případ Gisèle Pelicotové: Hanba jim, ne nám!",
-          "start": "2026-12-13T23:40:00Z",
-          "stop": "2026-12-14T00:33:00Z",
-          "description": "Šokující případ, který celosvětově hýbal médii i emocemi. Příběh Gisèle Pelicotové, kterou po téměř dekádu nechával znásilňovat jinými muži její vlastní manžel, otevřel mimo jiné i téma takzvaného drink spikingu. Francouzský dokument",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Metuzalém",
-          "start": "2026-12-14T00:35:00Z",
-          "stop": "2026-12-14T00:50:00Z",
-          "description": "Jak úspěšně stárnout. Eseje F. Koukolíka (2012). Připravil O. Reif",
-          "category": "Vzdělávání"
-        },
-        {
-          "title": "Verše pro dvě ruce",
-          "start": "2026-12-14T00:50:00Z",
-          "stop": "2026-12-14T01:10:00Z",
-          "description": "Neslyší, ale dokáží chytit za srdce neuvěřitelnými divadelními variacemi (2008). Režie P. Löffelmann",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Na vrcholky hor s Vladimírem Čechem",
-          "start": "2026-12-14T01:10:00Z",
-          "stop": "2026-12-14T01:28:00Z",
-          "description": "Klostermannova chata – kulturní památka v srdci Šumavy (2008)",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Zatopené osudy",
-          "start": "2026-12-14T01:30:00Z",
-          "stop": "2026-12-14T01:48:00Z",
-          "description": "Jaké jsou osudy lidí, jejichž rodiště přikryla vodní hladina (2008). Do nitra přehrady se vydejte s Miroslavem Vladykou",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Přísně tajné vraždy",
-          "start": "2026-12-14T01:50:00Z",
-          "stop": "2026-12-14T02:04:00Z",
-          "description": "Proč policisté doslova rozstříleli agenta a proč chtěli, aby léčka vypadala jako náhodná přestřelka? Pomozte odhalit viníky případů, které měly zůstat zapomenuty (2010). Režie M. Petrov",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Babylon",
-          "start": "2026-12-14T02:05:00Z",
-          "stop": "2026-12-14T02:30:00Z",
-          "description": "Světová válka ho vyhnala z Československa do Bělehradu a ta druhá, „domovinská“, zase zpět do Prahy. Vjeko Görz v dokumentárním cyklu o lidech, kteří žijí jinde, než jsou jejich kořeny (2015)",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Povoláním člověk",
-          "start": "2026-12-14T02:30:00Z",
-          "stop": "2026-12-14T02:56:00Z",
-          "description": "Disident, kněz, bývalý generální vikář, trapistický mnich, ale hlavně, jak sám říká, člověk Karel Satoria (2015). Dokument J. Slomianého a P. Všelichové",
-          "category": "Náboženské"
-        },
-        {
-          "title": "Tajemství gobelínů",
-          "start": "2026-12-14T03:00:00Z",
-          "stop": "2026-12-14T03:26:00Z",
-          "description": "Tradice výroby tapiserií je stará tisíce let a jedny z těch nejznámějších a nejlepších na světě vznikají v Čechách a na Moravě (2018). Režie M. Janičík",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Grand Canyon, dědictví, jež je třeba chránit",
-          "start": "2026-12-14T03:25:00Z",
-          "stop": "2026-12-14T04:17:00Z",
-          "description": "Vydejme se spolu s biology do Grand Canyonu, jedinečného a mystického místa. Poznáme ikonické druhy tohoto národního parku a zazní i hlas zástupců původních obyvatel, pro něž kaňon a řeka Colorado už po staletí znamená důležité propojení s přírodou. Francouzský dokument",
-          "category": "Dokumenty"
-        },
-        {
-          "title": "Zajímavosti z regionů",
-          "start": "2026-12-14T04:20:00Z",
-          "stop": "2026-12-14T04:45:00Z",
-          "description": "Události a informace z kraje, v němž žijete",
-          "category": "Zpravodajství"
-        },
-        {
-          "title": "Zprávy v českém znakovém jazyce",
-          "start": "2026-12-14T04:45:00Z",
-          "stop": "2026-12-14T04:55:00Z",
-          "description": null,
-          "category": "Zpravodajství"
-        },
         {
           "title": "Dobré ráno",
           "start": "2026-12-14T04:59:00Z",
@@ -6108,7 +5786,7 @@
         {
           "title": "Zprávy v českém znakovém jazyce",
           "start": "2026-12-15T04:45:00Z",
-          "stop": "2026-12-15T04:55:00Z",
+          "stop": "2026-12-15T04:54:00Z",
           "description": null,
           "category": "Zpravodajství"
         },
@@ -6148,7 +5826,7 @@
           "category": "Dokumenty"
         },
         {
-          "title": "Olověná voda",
+          "title": "Nedej se",
           "start": "2026-12-15T11:35:00Z",
           "stop": "2026-12-15T11:53:00Z",
           "description": "Blok občanské a ekologické publicistiky",
@@ -6156,8 +5834,8 @@
         },
         {
           "title": "Občanské noviny",
-          "start": "2026-12-15T11:57:00Z",
-          "stop": "2026-12-15T12:05:00Z",
+          "start": "2026-12-15T11:55:00Z",
+          "stop": "2026-12-15T12:03:00Z",
           "description": "Představujeme občanské iniciativy, které bdí nad ochranou životního prostředí a dobrou správou věcí ve veřejném zájmu - kdo vám pomůže?",
           "category": "Publicistika"
         },
@@ -7490,6 +7168,223 @@
           "stop": "2026-12-21T04:55:00Z",
           "description": null,
           "category": "Zpravodajství"
+        },
+        {
+          "title": "Moudrost štěstí",
+          "start": "2026-12-21T05:00:00Z",
+          "stop": "2026-12-21T06:30:00Z",
+          "description": "Patří k největším světovým autoritám, duchovní vůdce Tibeťanů Tändzin Gjamccho – 14. tibetský dalajlama a nositel Nobelovy ceny za mír. Unikátní dokumentární portrét propojuje jeho životní filozofii, humor, ale i nadčasové poselství o štěstí, míru, lidskosti a stavu naší planety. Švýcarský dokument",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Pulzující svět",
+          "start": "2026-12-21T06:30:00Z",
+          "stop": "2026-12-21T08:11:00Z",
+          "description": "Od žížaly po velrybu, od stébla trávy po obrovský strom. Jeden z posledních projektů filmaře, fotografa a především ochránce přírody Yanna Arthuse-Bertranda nás vezme do divoké přírody Francie. Její rozmanitost zachytily na dvě stovky tvůrců, kteří se podělili o unikátní záběry v tomto jedinečném dokumentárním filmu",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Návrat Mr. Beana",
+          "start": "2026-12-21T08:15:00Z",
+          "stop": "2026-12-21T08:40:00Z",
+          "description": "Další příběh oblíbeného komika, který se neustále, ale vítězně utkává s realitou života (1990). Hrají: R. Atkinson a další. Režie John Howard Davies (V anglickém znění s titulky)",
+          "category": "Zábava"
+        },
+        {
+          "title": "Lidové tradice v krajích České republiky",
+          "start": "2026-12-21T08:40:00Z",
+          "stop": "2026-12-21T09:40:00Z",
+          "description": "Mistři rukodělné výroby čtrnácti krajů České republiky a také unikátní památky na krajských Seznamech nemateriálních statků tradiční lidové kultury v hledáčku režisérky R. Šáchové",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Botswana - poslední africký ráj",
+          "start": "2026-12-21T09:45:00Z",
+          "stop": "2026-12-21T10:37:00Z",
+          "description": "Nezkrotná příroda, kam až oko dohlédne. A uprostřed africké savany se můžeme toulat s naším průvodcem a jeho přáteli, botswanskými Sany. Německý dokument",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Letecké katastrofy",
+          "start": "2026-12-21T10:35:00Z",
+          "stop": "2026-12-21T11:18:00Z",
+          "description": "20. prosince 2008. Po ranveji mezinárodního letiště v Denveru se rozjížděl let společnosti Continental Airlines 1404 mířící do Houstonu. V jednu chvíli se letadlo prudce vychýlilo z původního směru a vyjelo z dráhy. Kanadský cyklus dokumentárních rekonstrukcí",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Vánoce u císařského dvora",
+          "start": "2026-12-21T11:20:00Z",
+          "stop": "2026-12-21T12:09:00Z",
+          "description": "Píše se rok 1888. Štědrý večer plný noblesy a okázalosti je pro habsburskou rodinu důvodem ke dvojí radosti. Pod slavnostní náladou je však již cítit předzvěst tragédie. Rakouský dokument",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Vánoční království",
+          "start": "2026-12-21T12:15:00Z",
+          "stop": "2026-12-21T12:41:00Z",
+          "description": "Jak se rozmazlená princezna Zlatuška ztratila v lese a nakonec tam našla štěstí... Pohádka pro všechny děti a rodiče ve znakovém jazyce tlumočená do češtiny (2015). Režie A. Derzsiová",
+          "category": "Filmy"
+        },
+        {
+          "title": "Televizní klub neslyšících",
+          "start": "2026-12-21T12:45:00Z",
+          "stop": "2026-12-21T13:11:00Z",
+          "description": "Pořad pro neslyšící a jejich přátele",
+          "category": "Publicistika"
+        },
+        {
+          "title": "Cesty víry",
+          "start": "2026-12-21T13:10:00Z",
+          "stop": "2026-12-21T13:36:00Z",
+          "description": "Dokument o pražském arcibiskupovi Stanislavu Přibylovi. Pohled za kulisy vznešených církevních obřadů, sonda do nitra člověka, který zastává společensky významnou pozici. Režie B. Jetelina",
+          "category": "Náboženské"
+        },
+        {
+          "title": "Egypt z výšky",
+          "start": "2026-12-21T13:40:00Z",
+          "stop": "2026-12-21T15:08:00Z",
+          "description": "Další z projektů slavného režiséra Yanna Arthuse-Bertranda, který k natáčení využívá vrtulníky nebo horkovzdušné balóny. Francouzský dokument",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Ukradli torzo Jupitera",
+          "start": "2026-12-21T15:10:00Z",
+          "stop": "2026-12-21T16:46:00Z",
+          "description": "Policejní inspektorka a profesor řečtiny na svatební cestě aneb Ztřeštěná honba za překupníky s uměním. Annie Girardotová a Philippe Noiret v hlavních rolích francouzské komedie (1980). Dále hrají: F. Perrin, C. Alricová, R. Carel a další. Režie Philippe de Broca",
+          "category": "Filmy"
+        },
+        {
+          "title": "Evropa z výšky",
+          "start": "2026-12-21T16:50:00Z",
+          "stop": "2026-12-21T17:34:00Z",
+          "description": "Úchvatný pohled z ptačí perspektivy na evropský kontinent zahalený do sváteční atmosféry. Britský dokumentární cyklus",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Trampoty pana Beana",
+          "start": "2026-12-21T17:35:00Z",
+          "stop": "2026-12-21T18:00:00Z",
+          "description": "Další příběh oblíbeného komika, který se neustále, ale vítězně utkává s realitou života (1990). Hrají: R. Atkinson a další. Režie John Howard Davies (V anglickém znění s titulky)",
+          "category": "Zábava"
+        },
+        {
+          "title": "Zašlapané projekty",
+          "start": "2026-12-21T18:00:00Z",
+          "stop": "2026-12-21T18:18:00Z",
+          "description": "Karel Žlábek málem splnil sen Čechů o vlastním moři. Dokument z cyklu o unikátních nápadech, projektech a objevech, které za minulého režimu nesměly spatřit světlo světa (2009). Připravili J. Skalický a J. Procházka",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Zajímavosti z regionů",
+          "start": "2026-12-21T18:20:00Z",
+          "stop": "2026-12-21T18:45:00Z",
+          "description": "Události a informace z kraje, v němž žijete",
+          "category": "Zpravodajství"
+        },
+        {
+          "title": "Zprávy v českém znakovém jazyce",
+          "start": "2026-12-21T18:50:00Z",
+          "stop": "2026-12-21T19:00:00Z",
+          "description": null,
+          "category": "Zpravodajství"
+        },
+        {
+          "title": "Hodný, zlý a ošklivý",
+          "start": "2026-12-21T19:00:00Z",
+          "stop": "2026-12-21T21:51:00Z",
+          "description": "Tři pistolníci, nesnesitelný žár a jeden zatracený poklad. Slavný italský western s Clintem Eastwoodem v hlavní roli (1966). Dále hrají: E. Wallach, L. Van Cleef, A. Giuffre, M. Brega, R. Rassimovová a další. Scénář a režie Sergio Leone",
+          "category": "Filmy"
+        },
+        {
+          "title": "Stepující stonožka",
+          "start": "2026-12-21T22:00:00Z",
+          "stop": "2026-12-21T23:37:00Z",
+          "description": "Venuše v bedně, nahý muž v zahradě a Němci, kam se podíváš. Francouzská válečná komedie (1977). Hrají: F. Perrin, R. Mirmont, J.-J. Moreau, M. Galabru a další. Režie Jean Girault",
+          "category": "Filmy"
+        },
+        {
+          "title": "Sisi III",
+          "start": "2026-12-21T23:40:00Z",
+          "stop": "2026-12-22T00:27:00Z",
+          "description": "Osudy legendární císařovny ve víru otřesů evropské politiky i romantických dobrodružství (2023). Hrají: D. Devenportová, J. Schümann, D. Nosbuschová, T. Schleiffová, D. Korbmann, M. Grüsser a další. Režie Andreas Gutzeit",
+          "category": "Seriály"
+        },
+        {
+          "title": "Krásné země z výšky",
+          "start": "2026-12-22T00:25:00Z",
+          "stop": "2026-12-22T01:17:00Z",
+          "description": "Mystický ostrov na severu Evropy zrozený z ohně a ledu. Britský dokument",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Přidej se",
+          "start": "2026-12-22T01:20:00Z",
+          "stop": "2026-12-22T01:33:00Z",
+          "description": "Zachráněná oáza živé přírody v lomu Hády u Brna a unikátní kolonie netopýrů v Jabkenické oboře (2004). Režie P. Bezouška",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Ztracené adresy",
+          "start": "2026-12-22T01:35:00Z",
+          "stop": "2026-12-22T01:55:00Z",
+          "description": "Devadesát domů, pila, hamr, dvě elektrárny, šest hospod, kostel, fara. Nic už není. Počítačová současnost probouzí, co minulost pohřbila (2012). Režie J. Tabery",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Na vrcholky hor s Vladimírem Čechem",
+          "start": "2026-12-22T01:55:00Z",
+          "stop": "2026-12-22T02:13:00Z",
+          "description": "Chata Švýcárna – perla pod vrcholem Pradědu (2008)",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Sabotáž",
+          "start": "2026-12-22T02:15:00Z",
+          "stop": "2026-12-22T02:41:00Z",
+          "description": "Víte, co chcete? Udělejte to! Víte, co nechcete? Sabotujte to! (2007). Smršť nápadů a rad Vladimíra a Tobiho pro všechny mladé nejen duchem",
+          "category": "Děti a mládež"
+        },
+        {
+          "title": "Darované děti",
+          "start": "2026-12-22T02:40:00Z",
+          "stop": "2026-12-22T03:06:00Z",
+          "description": "Dokument o dětech z českých babyboxů, který vás přiměje zamyslet se, zvážit pro i proti a udělat si vlastní názor (2016). Režie P. Všelichová",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Hranice dokořán - Rozmówki polsko-czeskie",
+          "start": "2026-12-22T03:05:00Z",
+          "stop": "2026-12-22T03:30:00Z",
+          "description": "Pořad o problémech, radostech a spolupráci v příhraničních oblastech podél společné česko-polské hranice (2011)",
+          "category": "Publicistika"
+        },
+        {
+          "title": "Vyhnal jsem ovečky až na Javorníček",
+          "start": "2026-12-22T03:35:00Z",
+          "stop": "2026-12-22T03:52:00Z",
+          "description": "Aby valašské kotáry zůstaly valašskými horami (2004). Režie J. Večeřa",
+          "category": "Dokumenty"
+        },
+        {
+          "title": "Život na sněžných boudách",
+          "start": "2026-12-22T03:50:00Z",
+          "stop": "2026-12-22T04:16:00Z",
+          "description": "Muži z jesenické horské služby se natrvalo usadili také v Karlově (2019). Připravili: L. Carbolová, P. Kožušník a K. Řezníčková",
+          "category": "Publicistika"
+        },
+        {
+          "title": "Televizní klub neslyšících",
+          "start": "2026-12-22T04:15:00Z",
+          "stop": "2026-12-22T04:41:00Z",
+          "description": "Advent je čas, kdy se plní ta nejtajnější přání a oživují tradice našich předků. Pořad pro neslyšící a jejich přátele (2023). Režie A. Derzsiová",
+          "category": "Magazíny"
+        },
+        {
+          "title": "Zprávy v českém znakovém jazyce",
+          "start": "2026-12-22T04:45:00Z",
+          "stop": "2026-12-22T04:55:00Z",
+          "description": null,
+          "category": "Zpravodajství"
         }
       ]
     },
@@ -7499,174 +7394,6 @@
       "logo": "https://www.sms.cz/kategorie/televize/bmp/loga/velka/ct4.png",
       "source": "Česká televize (API)",
       "programmes": [
-        {
-          "title": "Archiv D",
-          "start": "2026-12-13T05:00:00Z",
-          "stop": "2026-12-13T05:30:00Z",
-          "description": "František Venclovský a Jan Novák společně v roce 1989 přeplavali řeku Angaru na Sibiři o délce téměř 50 km",
-          "category": "Sport"
-        },
-        {
-          "title": "Golf Time 2026",
-          "start": "2026-12-13T05:30:00Z",
-          "stop": "2026-12-13T05:45:00Z",
-          "description": "Informace, rady a rozhovory z domácího i světového golfu",
-          "category": "Sport"
-        },
-        {
-          "title": "BBV po 25 letech",
-          "start": "2026-12-13T05:45:00Z",
-          "stop": "2026-12-13T05:53:00Z",
-          "description": "Takové bylo sportovní zpravodajství před čtvrtstoletím...",
-          "category": "Sport"
-        },
-        {
-          "title": "World Tour Finals 2026",
-          "start": "2026-12-13T06:00:00Z",
-          "stop": "2026-12-13T07:55:00Z",
-          "description": "Přímý přenos utkání (Chang-čou)",
-          "category": "Sport"
-        },
-        {
-          "title": "Studio ČT sport",
-          "start": "2026-12-13T07:45:00Z",
-          "stop": "2026-12-13T08:45:00Z",
-          "description": "Kontinuální přehled dosavadního i očekávaného dění",
-          "category": "Sport"
-        },
-        {
-          "title": "SP v alpském lyžování 2026/2027",
-          "start": "2026-12-13T09:00:00Z",
-          "stop": "2026-12-13T10:00:00Z",
-          "description": "Přímý přenos 1. kola slalomu mužů (Val-d'Isère)",
-          "category": "Sport"
-        },
-        {
-          "title": "SP ve snowboardingu 2026/2027",
-          "start": "2026-12-13T10:00:00Z",
-          "stop": "2026-12-13T11:04:00Z",
-          "description": "Přímý přenos týmového snowboardcrossu žen a mužů (Cervinia)",
-          "category": "Sport"
-        },
-        {
-          "title": "Studio ČT sport",
-          "start": "2026-12-13T11:05:00Z",
-          "stop": "2026-12-13T11:15:00Z",
-          "description": "Kontinuální přehled dosavadního i očekávaného dění",
-          "category": "Sport"
-        },
-        {
-          "title": "SP v biatlonu 2026/2027",
-          "start": "2026-12-13T11:15:00Z",
-          "stop": "2026-12-13T11:55:00Z",
-          "description": "Přímý přenos závodu žen s hromadným startem (Annecy – Le Grand-Bornand)",
-          "category": "Sport"
-        },
-        {
-          "title": "MS ve florbalu mužů 2026 Finsko",
-          "start": "2026-12-13T12:00:00Z",
-          "stop": "2026-12-13T14:15:00Z",
-          "description": "Přímý přenos utkání o 3. místo (Tampere)",
-          "category": "Sport"
-        },
-        {
-          "title": "Studio ČT sport",
-          "start": "2026-12-13T14:20:00Z",
-          "stop": "2026-12-13T14:30:00Z",
-          "description": "Kontinuální přehled dosavadního i očekávaného dění",
-          "category": "Sport"
-        },
-        {
-          "title": "SP ve skocích na lyžích 2026/2027",
-          "start": "2026-12-13T14:30:00Z",
-          "stop": "2026-12-13T15:00:00Z",
-          "description": "Přímý přenos závodu mužů na velkém můstku (Titisee-Neustadt)",
-          "category": "Sport"
-        },
-        {
-          "title": "MS ve florbalu mužů 2026 Finsko",
-          "start": "2026-12-13T15:05:00Z",
-          "stop": "2026-12-13T17:35:00Z",
-          "description": "Přímý přenos finálového utkání (Tampere)",
-          "category": "Sport"
-        },
-        {
-          "title": "SP v alpském lyžování 2026/2027",
-          "start": "2026-12-13T17:50:00Z",
-          "stop": "2026-12-13T19:25:00Z",
-          "description": "Přímý přenos superobřího slalomu žen (Beaver Creek)",
-          "category": "Sport"
-        },
-        {
-          "title": "ME v házené žen 2026",
-          "start": "2026-12-13T19:30:00Z",
-          "stop": "2026-12-13T21:10:00Z",
-          "description": "Přímý přenos utkání hlavní skupiny (Polsko, Katovice)",
-          "category": "Sport"
-        },
-        {
-          "title": "Maxa liga 2026/2027",
-          "start": "2026-12-13T21:15:00Z",
-          "stop": "2026-12-13T21:35:00Z",
-          "description": "Sestřih utkání druhé nejvyšší ligy mužů",
-          "category": "Sport"
-        },
-        {
-          "title": "SP v alpském lyžování 2026/2027",
-          "start": "2026-12-13T21:40:00Z",
-          "stop": "2026-12-13T22:34:00Z",
-          "description": "Záznam 2. kola slalomu mužů (Val-d'Isère)",
-          "category": "Sport"
-        },
-        {
-          "title": "SP v cyklokrosu 2026/2027",
-          "start": "2026-12-13T22:40:00Z",
-          "stop": "2026-12-13T23:53:00Z",
-          "description": "Záznam závodu mužů (Skotsko, Glasgow)",
-          "category": "Sport"
-        },
-        {
-          "title": "Branky, body, vteřiny",
-          "start": "2026-12-14T00:05:00Z",
-          "stop": "2026-12-14T00:18:00Z",
-          "description": null,
-          "category": "Sport"
-        },
-        {
-          "title": "Euro Hockey Tour mužů 2026/2027",
-          "start": "2026-12-14T00:20:00Z",
-          "stop": "2026-12-14T02:14:00Z",
-          "description": "Záznam utkání SWISS Ice Hockey Games (Curych) - jen hra",
-          "category": "Sport"
-        },
-        {
-          "title": "Branky, body, vteřiny",
-          "start": "2026-12-14T02:20:00Z",
-          "stop": "2026-12-14T02:33:00Z",
-          "description": null,
-          "category": "Sport"
-        },
-        {
-          "title": "ME v házené žen 2026",
-          "start": "2026-12-14T02:35:00Z",
-          "stop": "2026-12-14T04:15:00Z",
-          "description": "Záznam utkání hlavní skupiny (Polsko, Katovice)",
-          "category": "Sport"
-        },
-        {
-          "title": "Maxa liga 2026/2027",
-          "start": "2026-12-14T04:20:00Z",
-          "stop": "2026-12-14T04:40:00Z",
-          "description": "Sestřih utkání druhé nejvyšší ligy mužů",
-          "category": "Sport"
-        },
-        {
-          "title": "Branky, body, vteřiny",
-          "start": "2026-12-14T04:40:00Z",
-          "stop": "2026-12-14T04:53:00Z",
-          "description": null,
-          "category": "Sport"
-        },
         {
           "title": "Euro Hockey Tour mužů 2026/2027",
           "start": "2026-12-14T05:00:00Z",
@@ -7766,45 +7493,31 @@
           "category": "Sport"
         },
         {
-          "title": "ME v házené žen 2026",
+          "title": "MS ve florbalu mužů 2026 Finsko",
           "start": "2026-12-14T20:45:00Z",
-          "stop": "2026-12-14T22:14:00Z",
-          "description": "Záznam utkání hlavní skupiny (Rumunsko, Kluž)",
+          "stop": "2026-12-15T00:11:00Z",
+          "description": "Záznam zlatého finálového utkání (Tampere) - jen hra",
           "category": "Sport"
         },
         {
-          "title": "SP v biatlonu 2026/2027",
-          "start": "2026-12-14T22:20:00Z",
-          "stop": "2026-12-14T22:55:00Z",
-          "description": "Záznam stíhacího závodu žen (Annecy – Le Grand-Bornand)",
+          "title": "ME v házené žen 2026",
+          "start": "2026-12-14T22:45:00Z",
+          "stop": "2026-12-15T00:14:00Z",
+          "description": "Záznam utkání hlavní skupiny (Rumunsko, Kluž)",
           "category": "Sport"
         },
         {
           "title": "Branky, body, vteřiny",
-          "start": "2026-12-14T22:55:00Z",
-          "stop": "2026-12-14T23:05:00Z",
+          "start": "2026-12-15T00:20:00Z",
+          "stop": "2026-12-15T00:30:00Z",
           "description": null,
           "category": "Sport"
         },
         {
-          "title": "Volejbalový magazín",
-          "start": "2026-12-14T23:10:00Z",
-          "stop": "2026-12-14T23:25:00Z",
-          "description": "Novinky a aktuální informace",
-          "category": "Sport"
-        },
-        {
           "title": "ME v házené žen 2026",
-          "start": "2026-12-14T23:25:00Z",
-          "stop": "2026-12-15T01:15:00Z",
+          "start": "2026-12-15T00:30:00Z",
+          "stop": "2026-12-15T02:04:00Z",
           "description": "Záznam utkání hlavní skupiny (Rumunsko, Kluž)",
-          "category": "Sport"
-        },
-        {
-          "title": "SP v alpském lyžování 2026/2027",
-          "start": "2026-12-15T01:20:00Z",
-          "stop": "2026-12-15T02:14:00Z",
-          "description": "Záznam 2. kola slalomu mužů (Val-d'Isère)",
           "category": "Sport"
         },
         {
@@ -7824,7 +7537,7 @@
         {
           "title": "Sportovec roku 2026",
           "start": "2026-12-15T04:05:00Z",
-          "stop": "2026-12-15T04:35:00Z",
+          "stop": "2026-12-15T04:25:00Z",
           "description": "Záznam vyhlášení ocenění v kategorii Sportovní legenda (Praha)",
           "category": "Sport"
         },
@@ -7845,7 +7558,7 @@
         {
           "title": "SP v cyklokrosu 2026/2027",
           "start": "2026-12-15T05:00:00Z",
-          "stop": "2026-12-15T06:20:00Z",
+          "stop": "2026-12-15T06:13:00Z",
           "description": "Záznam závodu mužů (Skotsko, Glasgow)",
           "category": "Sport"
         },
@@ -7880,7 +7593,7 @@
         {
           "title": "SP v biatlonu 2026/2027",
           "start": "2026-12-15T10:10:00Z",
-          "stop": "2026-12-15T11:05:00Z",
+          "stop": "2026-12-15T11:01:00Z",
           "description": "Záznam závodu mužů s hromadným startem (Annecy – Le Grand-Bornand)",
           "category": "Sport"
         },
@@ -7901,14 +7614,14 @@
         {
           "title": "Volejbalový magazín",
           "start": "2026-12-15T11:30:00Z",
-          "stop": "2026-12-15T11:45:00Z",
+          "stop": "2026-12-15T11:46:00Z",
           "description": "Novinky a aktuální informace",
           "category": "Sport"
         },
         {
           "title": "SP v biatlonu 2026/2027",
           "start": "2026-12-15T11:45:00Z",
-          "stop": "2026-12-15T12:25:00Z",
+          "stop": "2026-12-15T12:21:00Z",
           "description": "Záznam závodu žen s hromadným startem (Annecy – Le Grand-Bornand)",
           "category": "Sport"
         },
@@ -7922,14 +7635,14 @@
         {
           "title": "SP v cyklokrosu 2026/2027",
           "start": "2026-12-15T13:00:00Z",
-          "stop": "2026-12-15T14:15:00Z",
+          "stop": "2026-12-15T14:06:00Z",
           "description": "Záznam závodu žen (Skotsko, Glasgow)",
           "category": "Sport"
         },
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-15T14:20:00Z",
-          "stop": "2026-12-15T16:10:00Z",
+          "stop": "2026-12-15T16:05:00Z",
           "description": "Přímý přenos utkání hlavní skupiny (Polsko, Katovice)",
           "category": "Sport"
         },
@@ -7943,14 +7656,14 @@
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-15T16:50:00Z",
-          "stop": "2026-12-15T18:30:00Z",
-          "description": "Záznam utkání hlavní skupiny (Polsko, Katovice)",
+          "stop": "2026-12-15T18:35:00Z",
+          "description": "Přímý přenos utkání hlavní skupiny (Polsko, Katovice)",
           "category": "Sport"
         },
         {
           "title": "Sportovec roku 2026",
           "start": "2026-12-15T18:45:00Z",
-          "stop": "2026-12-15T19:15:00Z",
+          "stop": "2026-12-15T19:05:00Z",
           "description": "Záznam vyhlášení ocenění v kategorii Sportovní legenda (Praha)",
           "category": "Sport"
         },
@@ -7964,7 +7677,7 @@
         {
           "title": "SP v cyklokrosu 2026/2027",
           "start": "2026-12-15T21:15:00Z",
-          "stop": "2026-12-15T22:35:00Z",
+          "stop": "2026-12-15T22:28:00Z",
           "description": "Záznam závodu mužů (Skotsko, Glasgow)",
           "category": "Sport"
         },
@@ -7992,7 +7705,7 @@
         {
           "title": "SP v cyklokrosu 2026/2027",
           "start": "2026-12-16T01:10:00Z",
-          "stop": "2026-12-16T02:25:00Z",
+          "stop": "2026-12-16T02:16:00Z",
           "description": "Záznam závodu žen (Skotsko, Glasgow)",
           "category": "Sport"
         },
@@ -8006,7 +7719,7 @@
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-16T02:40:00Z",
-          "stop": "2026-12-16T04:20:00Z",
+          "stop": "2026-12-16T04:30:00Z",
           "description": "Záznam utkání hlavní skupiny (Polsko, Katovice)",
           "category": "Sport"
         },
@@ -8111,7 +7824,7 @@
         {
           "title": "Maxa liga 2026/2027",
           "start": "2026-12-16T16:15:00Z",
-          "stop": "2026-12-16T19:10:00Z",
+          "stop": "2026-12-16T19:09:00Z",
           "description": "Přímý přenos utkání 32. kola druhé nejvyšší ligy mužů",
           "category": "Sport"
         },
@@ -8139,7 +7852,7 @@
         {
           "title": "Maxa liga 2026/2027",
           "start": "2026-12-16T22:30:00Z",
-          "stop": "2026-12-17T00:25:00Z",
+          "stop": "2026-12-17T00:23:00Z",
           "description": "Záznam utkání 32. kola druhé nejvyšší ligy mužů - jen hra",
           "category": "Sport"
         },
@@ -8237,29 +7950,36 @@
         {
           "title": "Maxa liga 2026/2027",
           "start": "2026-12-17T08:45:00Z",
-          "stop": "2026-12-17T11:30:00Z",
+          "stop": "2026-12-17T11:26:00Z",
           "description": "Přímý přenos utkání 34. kola druhé nejvyšší ligy mužů",
           "category": "Sport"
         },
         {
           "title": "SP v alpském lyžování 2026/2027",
           "start": "2026-12-17T11:30:00Z",
-          "stop": "2026-12-17T12:00:00Z",
+          "stop": "2026-12-17T12:30:00Z",
           "description": "Přímý přenos sjezdu mužů (Val Gardena)",
           "category": "Sport"
         },
         {
           "title": "SP ve snowboardingu 2026/2027",
-          "start": "2026-12-17T12:00:00Z",
-          "stop": "2026-12-17T13:20:00Z",
+          "start": "2026-12-17T12:30:00Z",
+          "stop": "2026-12-17T13:50:00Z",
           "description": "Přímý přenos paralelního obřího slalomu žen a mužů (Carezza)",
           "category": "Sport"
         },
         {
-          "title": "ME v házené žen 2026",
-          "start": "2026-12-17T13:25:00Z",
+          "title": "Svět motorů 2026",
+          "start": "2026-12-17T13:55:00Z",
+          "stop": "2026-12-17T14:25:00Z",
+          "description": "Aktuality z domácího i světového motorsportu",
+          "category": "Sport"
+        },
+        {
+          "title": "Janev Cup 2026",
+          "start": "2026-12-17T14:25:00Z",
           "stop": "2026-12-17T14:55:00Z",
-          "description": "Záznam utkání hlavní skupiny (Polsko, Katovice)",
+          "description": "Ohlédnutí za 6. závodem domácího poháru",
           "category": "Sport"
         },
         {
@@ -8272,8 +7992,8 @@
         {
           "title": "CEV Liga mistryň 2026/2027",
           "start": "2026-12-17T16:00:00Z",
-          "stop": "2026-12-17T18:20:00Z",
-          "description": "Přímý přenos 6. utkání 4. kola",
+          "stop": "2026-12-17T18:19:00Z",
+          "description": "Přímý přenos 6. utkání 4. kola (Turecko)",
           "category": "Sport"
         },
         {
@@ -8314,7 +8034,7 @@
         {
           "title": "Maxa liga 2026/2027",
           "start": "2026-12-17T20:40:00Z",
-          "stop": "2026-12-17T22:35:00Z",
+          "stop": "2026-12-17T22:33:00Z",
           "description": "Záznam utkání 34. kola druhé nejvyšší ligy mužů - jen hra",
           "category": "Sport"
         },
@@ -8333,38 +8053,31 @@
           "category": "Sport"
         },
         {
-          "title": "MČR v plavání 2026",
+          "title": "CEV Liga mistryň 2026/2027",
           "start": "2026-12-18T00:15:00Z",
-          "stop": "2026-12-18T01:15:00Z",
-          "description": "Záznam závodů 1. dne domácího šampionátu v krátkém bazénu a 6. kola Českého poháru Arena Cup",
-          "category": "Sport"
-        },
-        {
-          "title": "Czech Dance Masters 2026",
-          "start": "2026-12-18T01:20:00Z",
-          "stop": "2026-12-18T01:50:00Z",
-          "description": "Ohlédnutí za domácím šampionátem",
-          "category": "Sport"
-        },
-        {
-          "title": "Krasobruslení ČR 2026",
-          "start": "2026-12-18T01:50:00Z",
-          "stop": "2026-12-18T02:20:00Z",
-          "description": "Ohlédnutí za mezinárodním závodem v synchronizovaném bruslení",
+          "stop": "2026-12-18T03:35:00Z",
+          "description": "Záznam 6. utkání 4. kola (Turecko)",
           "category": "Sport"
         },
         {
           "title": "Branky, body, vteřiny",
-          "start": "2026-12-18T02:25:00Z",
-          "stop": "2026-12-18T02:35:00Z",
+          "start": "2026-12-18T02:40:00Z",
+          "stop": "2026-12-18T02:50:00Z",
           "description": null,
           "category": "Sport"
         },
         {
-          "title": "ME v házené žen 2026",
-          "start": "2026-12-18T02:35:00Z",
-          "stop": "2026-12-18T04:05:00Z",
-          "description": "Záznam utkání hlavní skupiny (Polsko, Katovice)",
+          "title": "MČR v plavání 2026",
+          "start": "2026-12-18T02:50:00Z",
+          "stop": "2026-12-18T03:50:00Z",
+          "description": "Záznam závodů 1. dne domácího šampionátu v krátkém bazénu a 6. kola Českého poháru Arena Cup",
+          "category": "Sport"
+        },
+        {
+          "title": "Sokolský zpravodaj",
+          "start": "2026-12-18T03:55:00Z",
+          "stop": "2026-12-18T04:04:00Z",
+          "description": "Aktuality ze sokolského hnutí",
           "category": "Sport"
         },
         {
@@ -8384,7 +8097,7 @@
         {
           "title": "Maxa liga 2026/2027",
           "start": "2026-12-18T05:00:00Z",
-          "stop": "2026-12-18T06:55:00Z",
+          "stop": "2026-12-18T06:54:00Z",
           "description": "Záznam utkání 34. kola druhé nejvyšší ligy mužů - jen hra",
           "category": "Sport"
         },
@@ -8473,10 +8186,10 @@
           "category": "Sport"
         },
         {
-          "title": "ME v házené žen 2026",
+          "title": "ME žen - o 5. místo",
           "start": "2026-12-18T14:00:00Z",
-          "stop": "2026-12-18T15:50:00Z",
-          "description": "Přímý přenos utkání hlavní skupiny (Polsko, Katovice)",
+          "stop": "2026-12-18T15:40:00Z",
+          "description": "Přímý přenos utkání o 5. místo (Polsko, Katovice)",
           "category": "Sport"
         },
         {
@@ -8496,8 +8209,8 @@
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-18T16:35:00Z",
-          "stop": "2026-12-18T18:15:00Z",
-          "description": "Přímý přenos utkání o 5. místo (Polsko, Katovice)",
+          "stop": "2026-12-18T18:25:00Z",
+          "description": "Přímý přenos semifinálového utkání (Polsko, Katovice)",
           "category": "Sport"
         },
         {
@@ -8560,7 +8273,7 @@
           "title": "ME v házené žen 2026",
           "start": "2026-12-19T02:35:00Z",
           "stop": "2026-12-19T04:15:00Z",
-          "description": "Záznam utkání o 5. místo (Polsko, Katovice)",
+          "description": "Záznam semifinálového utkání (Polsko, Katovice)",
           "category": "Sport"
         },
         {
@@ -8671,7 +8384,7 @@
         {
           "title": "Maxa NBL 2026/2027",
           "start": "2026-12-19T16:20:00Z",
-          "stop": "2026-12-19T18:30:00Z",
+          "stop": "2026-12-19T18:24:00Z",
           "description": "Přímý přenos utkání 17. kola nejvyšší ligy mužů",
           "category": "Sport"
         },
@@ -8769,7 +8482,7 @@
         {
           "title": "Maxa NBL 2026/2027",
           "start": "2026-12-20T05:00:00Z",
-          "stop": "2026-12-20T07:10:00Z",
+          "stop": "2026-12-20T07:04:00Z",
           "description": "Záznam utkání 17. kola nejvyšší ligy mužů",
           "category": "Sport"
         },
@@ -8839,7 +8552,7 @@
         {
           "title": "Tipsport ELH 2026/2027",
           "start": "2026-12-20T13:35:00Z",
-          "stop": "2026-12-20T16:55:00Z",
+          "stop": "2026-12-20T16:50:00Z",
           "description": "Přímý přenos utkání 28. kola nejvyšší ligy mužů",
           "category": "Sport"
         },
@@ -8847,7 +8560,7 @@
           "title": "ME v házené žen 2026",
           "start": "2026-12-20T16:55:00Z",
           "stop": "2026-12-20T18:45:00Z",
-          "description": "Přímý přenos semifinálového utkání (Polsko, Katovice)",
+          "description": "Přímý přenos finálového utkání (Polsko, Katovice)",
           "category": "Sport"
         },
         {
@@ -8902,14 +8615,175 @@
         {
           "title": "ME v házené žen 2026",
           "start": "2026-12-21T02:20:00Z",
-          "stop": "2026-12-21T04:10:00Z",
-          "description": "Záznam semifinálového utkání (Polsko, Katovice)",
+          "stop": "2026-12-21T04:35:00Z",
+          "description": "Záznam finálového utkání (Polsko, Katovice)",
           "category": "Sport"
         },
         {
           "title": "Branky, body, vteřiny",
           "start": "2026-12-21T04:40:00Z",
           "stop": "2026-12-21T04:53:00Z",
+          "description": null,
+          "category": "Sport"
+        },
+        {
+          "title": "Tipsport ELH 2026/2027",
+          "start": "2026-12-21T05:00:00Z",
+          "stop": "2026-12-21T06:55:00Z",
+          "description": "Záznam utkání 28. kola nejvyšší ligy mužů - jen hra",
+          "category": "Sport"
+        },
+        {
+          "title": "Panorama",
+          "start": "2026-12-21T07:00:00Z",
+          "stop": "2026-12-21T07:30:00Z",
+          "description": "Aktuální povětrnostní zpravodajství pohledem panoramatických kamer",
+          "category": null
+        },
+        {
+          "title": "BBV po 25 letech",
+          "start": "2026-12-21T07:35:00Z",
+          "stop": "2026-12-21T07:43:00Z",
+          "description": "Takové bylo sportovní zpravodajství před čtvrtstoletím...",
+          "category": "Sport"
+        },
+        {
+          "title": "Běžkotoulky",
+          "start": "2026-12-21T07:45:00Z",
+          "stop": "2026-12-21T07:55:00Z",
+          "description": "Vydejte se s námi za těmi nejkrásnějšími místy v České republice. Tentokrát navštívíme obce Albrechtice v Jizerských horách a Bedřichov, tak neváhejte a pojeďte s námi!",
+          "category": "Sport"
+        },
+        {
+          "title": "Studio ČT sport",
+          "start": "2026-12-21T08:00:00Z",
+          "stop": "2026-12-21T11:25:00Z",
+          "description": "Kontinuální přehled dosavadního i očekávaného dění",
+          "category": "Sport"
+        },
+        {
+          "title": "Sportovní zprávy",
+          "start": "2026-12-21T11:25:00Z",
+          "stop": "2026-12-21T11:30:00Z",
+          "description": "Výsledky, informace, aktuality",
+          "category": "Sport"
+        },
+        {
+          "title": "Studio ČT sport",
+          "start": "2026-12-21T11:30:00Z",
+          "stop": "2026-12-21T13:00:00Z",
+          "description": "Kontinuální přehled dosavadního i očekávaného dění",
+          "category": "Sport"
+        },
+        {
+          "title": "SP v cyklokrosu 2026/2027",
+          "start": "2026-12-21T13:00:00Z",
+          "stop": "2026-12-21T14:20:00Z",
+          "description": "Záznam závodu mužů (Koksijde)",
+          "category": "Sport"
+        },
+        {
+          "title": "Studio ČT sport",
+          "start": "2026-12-21T14:20:00Z",
+          "stop": "2026-12-21T15:05:00Z",
+          "description": "Kontinuální přehled dosavadního i očekávaného dění",
+          "category": "Sport"
+        },
+        {
+          "title": "Volejbalový magazín",
+          "start": "2026-12-21T15:10:00Z",
+          "stop": "2026-12-21T15:25:00Z",
+          "description": "Novinky a aktuální informace",
+          "category": "Sport"
+        },
+        {
+          "title": "Tipsport ELH 2026/2027",
+          "start": "2026-12-21T15:30:00Z",
+          "stop": "2026-12-21T19:00:00Z",
+          "description": "Přímý přenos utkání 29. kola nejvyšší ligy mužů",
+          "category": "Sport"
+        },
+        {
+          "title": "SP v alpském lyžování 2026/2027",
+          "start": "2026-12-21T19:05:00Z",
+          "stop": "2026-12-21T19:45:00Z",
+          "description": "Sestřih 1. kola slalomu mužů (Alta Badia)",
+          "category": "Sport"
+        },
+        {
+          "title": "SP v alpském lyžování 2026/2027",
+          "start": "2026-12-21T19:50:00Z",
+          "stop": "2026-12-21T21:00:00Z",
+          "description": "Přímý přenos 2. kola slalomu mužů (Alta Badia)",
+          "category": "Sport"
+        },
+        {
+          "title": "Sportovec roku 2026",
+          "start": "2026-12-21T21:05:00Z",
+          "stop": "2026-12-21T22:35:00Z",
+          "description": "Záznam přímého přenosu slavnostního vyhlášení 68. ročníku novinářské ankety Sportovec roku 2026. Moderuje D. Stach. Režie M. Straka",
+          "category": "Zábava"
+        },
+        {
+          "title": "Maxa liga 2026/2027",
+          "start": "2026-12-21T22:40:00Z",
+          "stop": "2026-12-21T23:00:00Z",
+          "description": "Sestřih utkání druhé nejvyšší ligy mužů",
+          "category": "Sport"
+        },
+        {
+          "title": "Branky, body, vteřiny",
+          "start": "2026-12-21T23:00:00Z",
+          "stop": "2026-12-21T23:10:00Z",
+          "description": null,
+          "category": "Sport"
+        },
+        {
+          "title": "Tipsport ELH 2026/2027",
+          "start": "2026-12-21T23:15:00Z",
+          "stop": "2026-12-22T01:10:00Z",
+          "description": "Záznam utkání 29. kola nejvyšší ligy mužů - jen hra",
+          "category": "Sport"
+        },
+        {
+          "title": "SP v cyklokrosu 2026/2027",
+          "start": "2026-12-22T01:10:00Z",
+          "stop": "2026-12-22T02:30:00Z",
+          "description": "Záznam závodu mužů (Koksijde)",
+          "category": "Sport"
+        },
+        {
+          "title": "Branky, body, vteřiny",
+          "start": "2026-12-22T02:35:00Z",
+          "stop": "2026-12-22T02:45:00Z",
+          "description": null,
+          "category": "Sport"
+        },
+        {
+          "title": "SP v alpském lyžování 2026/2027",
+          "start": "2026-12-22T02:45:00Z",
+          "stop": "2026-12-22T03:55:00Z",
+          "description": "Záznam 2. kola slalomu mužů (Alta Badia)",
+          "category": "Sport"
+        },
+        {
+          "title": "Archiv D",
+          "start": "2026-12-22T04:00:00Z",
+          "stop": "2026-12-22T04:31:00Z",
+          "description": "První část devítidílného seriálu z roku 2006 o naší nejstarší televizní zpravodajské relaci Branky, body, vteřiny",
+          "category": "Sport"
+        },
+        {
+          "title": "Běžkotoulky",
+          "start": "2026-12-22T04:35:00Z",
+          "stop": "2026-12-22T04:45:00Z",
+          "description": "Vydejte se s námi za těmi nejkrásnějšími místy v České republice. Tentokrát navštívíme obce Albrechtice v Jizerských horách a Bedřichov, tak neváhejte a pojeďte s námi!",
+          "category": "Sport"
+        },
+        {
+          "title": "Branky, body, vteřiny",
+          "start": "2026-12-22T04:45:00Z",
+          "stop": "2026-12-22T04:55:00Z",
           "description": null,
           "category": "Sport"
         }
